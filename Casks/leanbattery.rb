@@ -1,6 +1,6 @@
 cask "leanbattery" do
-  version "0.3.0"
-  sha256 "4046d773c11eddef2aa46acd6e849eb8c2b4150bc1f17dd106d2d4f4d24dad9f"
+  version "0.3.1"
+  sha256 "d60d9f7c802475348a16b1a74ddd2036a33ad7a83ee631b91f357251d268b964"
 
   url "https://github.com/mattivilola/lean-battery/releases/download/v#{version}/LeanBattery.dmg"
   name "LeanBattery"
